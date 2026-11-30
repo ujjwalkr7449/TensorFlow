@@ -96,3 +96,8 @@ model = keras.Sequential([
     layers.Dense(128, activation="relu"),
     layers.Dense(10, activation="softmax")
 ])
+
+base_model = tf.keras.applications.MobileNetV2(
+    weights="imagenet",
+    include_top=False
+)
