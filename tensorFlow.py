@@ -6,3 +6,20 @@ print(x)
 print(x.shape)
 print(x.ndim)
 print(x.dtype)
+x = tf.Variable([1.0, 2.0, 3.0])
+
+x.assign([4.0, 5.0, 6.0])
+"""tf.Variable is used for values that need to be 
+updated during training, such as neural network weights and biases
+tf.constant
+    ↓
+Value normally doesn't change
+
+tf.Variable
+    ↓
+Value can be updated"""
+w = tf.Variable(2.0)
+
+w.assign(5.0)
+
+print(w)
