@@ -23,3 +23,6 @@ w = tf.Variable(2.0)
 w.assign(5.0)
 
 print(w)
+
+from tensorflow import keras
+from tensorflow.keras import layers
