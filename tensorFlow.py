@@ -80,3 +80,11 @@ Output generally:
 0 → 1
 
 Binary classification में common.'''
+
+"""Softmax
+Multiple classes के लिए probability distribution देता है।
+
+Example:
+Cat       0.10
+Dog       0.75
+Horse     0.15"""
