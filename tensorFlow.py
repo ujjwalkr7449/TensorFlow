@@ -88,3 +88,11 @@ Example:
 Cat       0.10
 Dog       0.75
 Horse     0.15"""
+
+model = keras.Sequential([
+    layers.Conv2D(32, (3, 3), activation="relu"),
+    layers.MaxPooling2D((2, 2)),
+    layers.Flatten(),
+    layers.Dense(128, activation="relu"),
+    layers.Dense(10, activation="softmax")
+])
