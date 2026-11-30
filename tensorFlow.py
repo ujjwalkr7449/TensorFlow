@@ -101,3 +101,10 @@ base_model = tf.keras.applications.MobileNetV2(
     weights="imagenet",
     include_top=False
 )
+dataset = tf.data.Dataset.from_tensor_slices(
+    (x_train, y_train)
+)
+
+dataset = dataset.shuffle(1000)
+dataset = dataset.batch(32)
+dataset = dataset.prefetch(tf.data.AUTOTUNE)
