@@ -37,3 +37,32 @@ model.compile(
     loss="sparse_categorical_crossentropy",
     metrics=["accuracy"]
 )
+
+"""Optimizer
+Model के weights update करता है।
+
+Examples:
+SGD
+Adam
+RMSprop
+
+Loss
+Prediction कितनी गलत है, यह measure करता है।
+Metrics
+Model की performance measure करती हैं।"""
+
+
+#fit() — बहुत common
+model.fit(    x_train,    y_train,    epochs=10,    batch_size=32)
+
+
+'''तुम्हें समझना चाहिए:
+epochs
+batch_size
+validation_data
+steps_per_epoch
+
+Epoch
+पूरे training dataset पर model का एक complete pass.
+Batch size
+एक बार में model को कितने samples दिए जा रहे हैं।'''
