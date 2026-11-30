@@ -66,3 +66,17 @@ Epoch
 पूरे training dataset पर model का एक complete pass.
 Batch size
 एक बार में model को कितने samples दिए जा रहे हैं।'''
+
+#Activation Functions
+#ReLU
+f(x) = max(0, x)
+
+#Use:
+activation="relu"
+
+
+'''Sigmoid
+Output generally:
+0 → 1
+
+Binary classification में common.'''
