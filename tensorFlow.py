@@ -120,4 +120,8 @@ callback = tf.keras.callbacks.EarlyStopping(
     patience=3
 )
 """EarlyStopping stops training when the monitored validation metric stops 
-t improving, helping reduce overfitting and unnecessary training."""
+improving, helping reduce overfitting and unnecessary training."""
+#🔥 13. Model Saving & Loading
+model.save("model.keras")
+model = tf.keras.models.load_model("model.keras")
+
