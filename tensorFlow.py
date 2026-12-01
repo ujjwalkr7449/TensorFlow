@@ -127,4 +127,4 @@ model = tf.keras.models.load_model("model.keras")
 
 #🔥 14. Model Evaluation
 model.evaluate(x_test, y_test)
-
+model.predict(x_test)
