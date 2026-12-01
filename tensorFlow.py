@@ -125,3 +125,6 @@ improving, helping reduce overfitting and unnecessary training."""
 model.save("model.keras")
 model = tf.keras.models.load_model("model.keras")
 
+#🔥 14. Model Evaluation
+model.evaluate(x_test, y_test)
+
