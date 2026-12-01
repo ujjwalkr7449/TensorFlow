@@ -108,7 +108,16 @@ dataset = tf.data.Dataset.from_tensor_slices(
 dataset = dataset.shuffle(1000)
 dataset = dataset.batch(32)
 dataset = dataset.prefetch(tf.data.AUTOTUNE)
+
+#🔥 12. Training Callbacks
+
 """EarlyStopping
 ModelCheckpoint
 ReduceLROnPlateau
 TensorBoard"""
+callback = tf.keras.callbacks.EarlyStopping(
+    monitor="val_loss",
+    patience=3
+)
+"""EarlyStopping stops training when the monitored validation metric stops 
+t improving, helping reduce overfitting and unnecessary training."""
