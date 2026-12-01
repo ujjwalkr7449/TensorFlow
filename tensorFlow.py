@@ -108,3 +108,7 @@ dataset = tf.data.Dataset.from_tensor_slices(
 dataset = dataset.shuffle(1000)
 dataset = dataset.batch(32)
 dataset = dataset.prefetch(tf.data.AUTOTUNE)
+"""EarlyStopping
+ModelCheckpoint
+ReduceLROnPlateau
+TensorBoard"""
