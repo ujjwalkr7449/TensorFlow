@@ -139,3 +139,6 @@ Data Augmentation
 Early Stopping
 More Data
 Transfer Learning"""
+
+#🔥 16. GPU
+print(tf.config.list_physical_devices("GPU"))
