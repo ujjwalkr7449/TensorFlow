@@ -158,3 +158,18 @@ What is tf.GradientTape()?
 
 tf.GradientTape records operations so TensorFlow can automatically compute gradients for differentiation.'''
 
+#🔥 18. Custom Training Loop
+with tf.GradientTape() as tape:
+
+    predictions = model(x)
+
+    loss = loss_function(y, predictions)
+
+gradients = tape.gradient(
+    loss,
+    model.trainable_variables
+)
+
+optimizer.apply_gradients(
+    zip(gradients, model.trainable_variables)
+)
