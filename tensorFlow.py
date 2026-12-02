@@ -147,3 +147,8 @@ Why do we use GPU in deep learning?
 
 Answer:
 GPUs can perform many numerical operations in parallel, making them well suited for deep-learning workload"""
+#🔥 17. TensorFlow Automatic Differentiation
+with tf.GradientTape() as tape:
+    y = x ** 2
+
+dy_dx = tape.gradient(y, x)
