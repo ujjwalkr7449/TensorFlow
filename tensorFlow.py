@@ -173,3 +173,13 @@ gradients = tape.gradient(
 optimizer.apply_gradients(
     zip(gradients, model.trainable_variables)
 )
+
+"""19. NLP / Transformers
+Tokenization
+Embedding
+Sequence
+Attention
+Transformer
+Encoder
+Decoder
+Self-Attention"""
