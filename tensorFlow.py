@@ -142,3 +142,8 @@ Transfer Learning"""
 
 #🔥 16. GPU
 print(tf.config.list_physical_devices("GPU"))
+"""Question:
+Why do we use GPU in deep learning?
+
+Answer:
+GPUs can perform many numerical operations in parallel, making them well suited for deep-learning workload"""
