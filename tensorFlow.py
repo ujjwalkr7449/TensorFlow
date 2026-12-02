@@ -152,3 +152,9 @@ with tf.GradientTape() as tape:
     y = x ** 2
 
 dy_dx = tape.gradient(y, x)
+'''
+What is tf.GradientTape()?
+
+
+tf.GradientTape records operations so TensorFlow can automatically compute gradients for differentiation.'''
+
