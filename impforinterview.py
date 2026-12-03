@@ -24,3 +24,9 @@ b = tf.constant([[5, 6], [7, 8]])
 result = tf.matmul(a, b)
 
 print(result)
+#ReLU, Sigmoid, Softmax\
+x = tf.constant([-2.0, 0.0, 2.0])
+
+print(tf.nn.relu(x))
+print(tf.nn.sigmoid(x))
+print(tf.nn.softmax(x))
