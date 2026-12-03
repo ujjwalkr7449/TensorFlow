@@ -30,3 +30,12 @@ x = tf.constant([-2.0, 0.0, 2.0])
 print(tf.nn.relu(x))
 print(tf.nn.sigmoid(x))
 print(tf.nn.softmax(x))
+
+#tf.Variable
+x = tf.Variable(10.0)
+
+x.assign(20.0)
+print(x)
+
+x.assign_add(5.0)
+print(x)
