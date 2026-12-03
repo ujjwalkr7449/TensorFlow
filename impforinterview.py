@@ -39,3 +39,14 @@ print(x)
 
 x.assign_add(5.0)
 print(x)
+#GradientTape
+import tensorflow as tf
+
+x = tf.Variable(3.0)
+
+with tf.GradientTape() as tape:
+    y = x ** 2
+
+gradient = tape.gradient(y, x)
+
+print(gradient)
