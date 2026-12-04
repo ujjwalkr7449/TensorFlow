@@ -65,3 +65,6 @@ model.compile(
 )
 
 model.summary()
+
+#Model tarin do 
+model.fit(X_train, y_train, epochs=10, batch_size=32)
