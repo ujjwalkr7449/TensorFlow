@@ -103,3 +103,10 @@ model.compile(
 model.fit(X_train, y_train, epochs=5)
 
 model.evaluate(X_test, y_test)
+
+#Overfitting
+model = tf.keras.Sequential([
+    tf.keras.layers.Dense(128, activation="relu"),
+    tf.keras.layers.Dropout(0.5),
+    tf.keras.layers.Dense(10, activation="softmax")
+])
