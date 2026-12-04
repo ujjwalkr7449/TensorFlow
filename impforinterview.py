@@ -50,6 +50,8 @@ with tf.GradientTape() as tape:
 gradient = tape.gradient(y, x)
 
 print(gradient)
+
+
 #Simple Neural Network
 import tensorflow as tf
 
@@ -70,3 +72,6 @@ model.summary()
 model.fit(X_train, y_train, epochs=10, batch_size=32)
 #Evaluate the model
 model.evaluate(X_test, y_test)
+#predict the output
+predictions = model.predict(X_test)
+
